@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Hall Arcade</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <div class="brand">
+          <div class="mascot" aria-hidden="true">
+            <span class="cap"></span>
+            <span class="face">:)</span>
+          </div>
+          <div>
+            <p class="eyebrow">Study Hall Arcade</p>
+            <h1>Small games for a quiet break.</h1>
+            <p class="lede">
+              A calm little arcade with Snake, Tetris, and 2048, styled like a
+              friendly classroom resource instead of a flashy game portal.
+            </p>
+          </div>
+        </div>
+
+        <section class="info-panel" aria-label="How to play">
+          <div>
+            <h2>Quick Notes</h2>
+            <p>Use your keyboard for the best experience.</p>
+          </div>
+          <ul>
+            <li>Snake: arrow keys or WASD</li>
+            <li>Tetris: arrows, Z/X, space to flip, down to drop, Enter to drop</li>
+            <li>2048: arrow keys or WASD</li>
+            <li>Pong: mouse or up/down, space to pause</li>
+            <li>Breakout: arrows or mouse</li>
+            <li>Connect Four: click a column</li>
+            <li>Minesweeper: click to reveal, right click to flag</li>
+          </ul>
+        </section>
+      </header>
+
+      <nav class="game-nav" aria-label="Choose a game">
+        <button class="game-tab active" data-game="snake">Snake</button>
+        <button class="game-tab" data-game="tetris">Tetris</button>
+        <button class="game-tab" data-game="2048">2048</button>
+        <button class="game-tab" data-game="pong">Pong</button>
+        <button class="game-tab" data-game="breakout">Breakout</button>
+        <button class="game-tab" data-game="connect4">Connect Four</button>
+        <button class="game-tab" data-game="minesweeper">Minesweeper</button>
+      </nav>
+
+      <section class="stage">
+        <div class="stage-header">
+          <div>
+            <h2 id="game-title">Snake</h2>
+            <p id="game-copy">Eat the dots, avoid the walls, and try not to get stuck.</p>
+          </div>
+          <div class="scoreboard">
+            <div>
+              <span>Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span>Best</span>
+              <strong id="best">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="playfield-wrap">
+          <canvas id="game-canvas" width="400" height="400" aria-label="Game canvas"></canvas>
+
+          <div id="grid-2048" class="grid-2048" aria-hidden="true"></div>
+
+          <div class="touch-controls" aria-label="Touch controls">
+            <button data-touch="up">Up</button>
+            <div class="touch-row">
+              <button data-touch="left">Left</button>
+              <button data-touch="down">Down</button>
+              <button data-touch="right">Right</button>
+            </div>
+            <button data-touch="drop" class="wide">Drop / Pause</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="footer-strip">
+        <p>
+          Built with plain HTML, CSS, and JavaScript. Lightweight, local, and easy to run.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
